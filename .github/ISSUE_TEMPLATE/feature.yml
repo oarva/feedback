@@ -1,0 +1,23 @@
+name: Improvement suggestion
+description: An idea that makes an Avra product better
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: product
+    attributes:
+      label: Product
+      options:
+        - Avra [code]
+        - Avra SERVE
+        - Avra eNg
+        - Avra ExA
+        - Avra KVadra
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: The suggestion
+      description: What should change, and what it unlocks for you. One idea per issue.
+    validations:
+      required: true
