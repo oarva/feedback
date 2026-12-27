@@ -21,7 +21,8 @@ Correctly reported bugs are fixed free of charge; so are correctly submitted imp
 ## What doesn't belong here
 
 - **Secrets** — API keys, tokens, passwords, invoice numbers, account details. This tracker is public; email [root@avrao.com](mailto:root@avrao.com) instead.
-- **Security reports** — never in a public issue. root@avrao.com.
+- **Security reports** — never in a public issue. root@avrao.com, encrypted if you like: [GPG key](https://leonardofaoro.com/assets/gpg.txt)
+    (`8018 6C4E 0B55 7172 7FF2  EED0 E07A 9337 4443 E5CB`).
 - **Abuse from Avra SERVE boxes** — root@avrao.com. We read every report, and we act on it.
 - **Billing and account matters** — root@avrao.com.
 
@@ -29,4 +30,4 @@ Every issue is read by an engineer, not a support queue.
 
 ---
 
-Run by AVRAO SRL, Romania · [avrao.com](https://avrao.com)
+Run by AVRAO SRL · [avrao.com](https://avrao.com)
